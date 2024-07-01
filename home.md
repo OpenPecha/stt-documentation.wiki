@@ -6,6 +6,7 @@ Repositories related to STT/TTS are
 - [stt-split-audio](https://github.com/OpenPecha/stt-split-audio)
     - Download audio from links in catalog google sheets and split the audio, run inference and create csv to be uploaded in stt.pecha.tools DB.
         - [STT_NS Catalog | Natural Speech](https://docs.google.com/spreadsheets/d/107pF1LcHgbJtCGCdGwffqIyM70eImBmgPOjUuHQfZ7g/edit?usp=sharing)
+        - [STT_NS Parliament Catalog | Natural Speech](https://docs.google.com/spreadsheets/d/1aShlQ9I2FS_PX_8Ukvc1nr8qOiMePdAzO-hs6-vWKko/edit?gid=1733196033#gid=1733196033)
         - [STT_TT Catalog | Tibetan Teachings](https://docs.google.com/spreadsheets/d/1zX1JEUigHX5gSwfJKqeerhs_5Xxkq8wFbpVUBjrKEnc/edit?usp=sharing)
         - [STT_CS Catalog | Children Speech](https://docs.google.com/spreadsheets/d/1-WuaaWKIHJfGQhDXVSwG-v2qGqxQYVqqk7lFeHyxEzk/edit?usp=sharing)
         - [STT_MV Catalog | Tibetan Movies](https://docs.google.com/spreadsheets/d/1UOhU5Jcge89URmfagDf7Imm_QP74opOx6QsS2LaOSd0/edit?usp=sharing)
@@ -13,6 +14,7 @@ Repositories related to STT/TTS are
         - [STT_PC Catalog | Podcast](https://docs.google.com/spreadsheets/d/1wJ2tPcTec_KnIaN0qcn5fOhBGMzYSHBXmv3kgHYVPlg/edit?usp=sharing)
         - [STT_HS Catalog | History](https://docs.google.com/spreadsheets/d/1SjlnWsr6YVhBIW6EaS0ITmboDmEuj2VnxGRNL50OPx4/edit?usp=sharing)   
         - [STT_NV Catalog | News](https://docs.google.com/spreadsheets/d/1iKV46XlcFAWXOMq-I2dZXGZ7CttC2eW3/edit?usp=sharing&ouid=113331048033531729878&rtpof=true&sd=true)
+        - [STT_NW Catalog | News](https://docs.google.com/spreadsheets/d/1f5KlXPou3UtmRCCEVgwgoJms5WkRiAqb/edit?gid=453963600#gid=453963600)
 - [pecha-tools-for-stt](https://github.com/OpenPecha/pecha-tools-for-stt)
     - The Next.js web app for annotation and reports
 - [saymore-report-generator](https://github.com/OpenPecha/saymore-report-generator)
