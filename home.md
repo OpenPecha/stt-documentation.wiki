@@ -16,7 +16,7 @@ Repositories related to STT/TTS are
         - [STT_NV Catalog | News](https://docs.google.com/spreadsheets/d/1iKV46XlcFAWXOMq-I2dZXGZ7CttC2eW3/edit?usp=sharing&ouid=113331048033531729878&rtpof=true&sd=true)
         - [STT_NW Catalog | News](https://docs.google.com/spreadsheets/d/1f5KlXPou3UtmRCCEVgwgoJms5WkRiAqb/edit?gid=453963600#gid=453963600)
         - [STT Monthly Upload Stats | Stats](https://docs.google.com/spreadsheets/d/1dbMC6HSOgVQZ1YXDvl-sqgAieBFyeaPAS0g7QHbSRNk/edit?usp=sharing)
-        - [STT data target Stats | Stats](https://docs.google.com/spreadsheets/d/10LZqr3KGAFlBAzbEQcGv_BsPBrX-mlKh0DPSHQq6MhM/edit?gid=60530289#gid=60530289)
+        - [STT Data Target Stats | Stats](https://docs.google.com/spreadsheets/d/10LZqr3KGAFlBAzbEQcGv_BsPBrX-mlKh0DPSHQq6MhM/edit?gid=60530289#gid=60530289)
 
 - [pecha-tools-for-stt](https://github.com/OpenPecha/pecha-tools-for-stt)
     - The Next.js web app for annotation and reports
