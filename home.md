@@ -6,12 +6,14 @@ Repositories related to STT/TTS are
 - [stt-split-audio](https://github.com/OpenPecha/stt-split-audio)
     - Download audio from links in catalog google sheets and split the audio, run inference and create csv to be uploaded in stt.pecha.tools DB.
         - [STT_NS Catalog | Natural Speech](https://docs.google.com/spreadsheets/d/107pF1LcHgbJtCGCdGwffqIyM70eImBmgPOjUuHQfZ7g/edit?usp=sharing)
+        - [STT_NS_YT](https://docs.google.com/spreadsheets/d/1CfNpMZNJhVhw8auTI8Q59qBeoB0ygD0PTtb-vbDYOkE/edit?gid=415669310#gid=415669310)
         - [STT_NS Parliament Catalog | Natural Speech](https://docs.google.com/spreadsheets/d/1aShlQ9I2FS_PX_8Ukvc1nr8qOiMePdAzO-hs6-vWKko/edit?gid=1733196033#gid=1733196033)
         - [STT_TT Catalog | Tibetan Teachings](https://docs.google.com/spreadsheets/d/1zX1JEUigHX5gSwfJKqeerhs_5Xxkq8wFbpVUBjrKEnc/edit?usp=sharing)
-        - [STT_CS Catalog | Children Speech](https://docs.google.com/spreadsheets/d/1-WuaaWKIHJfGQhDXVSwG-v2qGqxQYVqqk7lFeHyxEzk/edit?usp=sharing)
+        - [STT_CS Catalog  1 | Children Speech](https://docs.google.com/spreadsheets/d/1qSv9xltNGs3i_ojYUCw_bUCUCQo1RvRopXs1tqHFU1E/edit?gid=0#gid=0)
+        - [STT_CS Catalog  2 | Children Speech](https://docs.google.com/spreadsheets/d/1aDecTnM238oiSzl3_8RQ1AJ0ygIp5jWHyn_7bLMfR2c/edit?pli=1&gid=1018267863#gid=1018267863)
         - [STT_MV Catalog | Tibetan Movies](https://docs.google.com/spreadsheets/d/1UOhU5Jcge89URmfagDf7Imm_QP74opOx6QsS2LaOSd0/edit?usp=sharing)
         - [STT_AB Catalog | Audio Book](https://docs.google.com/spreadsheets/d/1yKSzConuVWo8BuMDs2mabF5iiBKUz2wF--LIabFN6QE/edit?usp=sharing)
-        - [STT_PC Catalog | Podcast](https://docs.google.com/spreadsheets/d/1wJ2tPcTec_KnIaN0qcn5fOhBGMzYSHBXmv3kgHYVPlg/edit?usp=sharing)
+        - [STT_PC Catalog | Podcast](https://docs.google.com/spreadsheets/d/1U6Bm7mx1XpbgvHzXlxGv_BQR-bhBern5/edit?gid=1125053837#gid=1125053837)
         - [STT_HS Catalog | History](https://docs.google.com/spreadsheets/d/1SjlnWsr6YVhBIW6EaS0ITmboDmEuj2VnxGRNL50OPx4/edit?usp=sharing)   
         - [STT_NV Catalog | News](https://docs.google.com/spreadsheets/d/1iKV46XlcFAWXOMq-I2dZXGZ7CttC2eW3/edit?usp=sharing&ouid=113331048033531729878&rtpof=true&sd=true)
         - [STT_NW Catalog | News](https://docs.google.com/spreadsheets/d/1f5KlXPou3UtmRCCEVgwgoJms5WkRiAqb/edit?gid=453963600#gid=453963600)
@@ -36,3 +38,9 @@ Repositories related to STT/TTS are
     - Deploy model on SageMaker Endpoint
 - [stt-inference-api](https://github.com/OpenPecha/stt-inference-api)
     - FastAPI inference for STT/TTS. Not used currently.
+- [tts-model](https://github.com/OpenPecha/tts-model.git)
+    - A pipeline to preprocess and train the MMS TTS model
+- [stt-spoken-to-written](https://github.com/OpenPecha/stt-spoken-to-written.git)
+    - A notebook to prepare the training dataset for colloquial model 
+    - [Colloquial_catalog](https://docs.google.com/spreadsheets/d/1T9I5DDuFCLsV4Pzn_AxJL8Zc92pD-M2CZ0Y0YS276sk/edit?gid=0#gid=0)
+            
