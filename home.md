@@ -10,7 +10,7 @@ Repositories related to STT/TTS are
         - [STT_NS Parliament Catalog | Natural Speech](https://docs.google.com/spreadsheets/d/1aShlQ9I2FS_PX_8Ukvc1nr8qOiMePdAzO-hs6-vWKko/edit?gid=1733196033#gid=1733196033)
         - [STT_TT Catalog | Tibetan Teachings](https://docs.google.com/spreadsheets/d/1zX1JEUigHX5gSwfJKqeerhs_5Xxkq8wFbpVUBjrKEnc/edit?usp=sharing)
         - [STT_CS Catalog  1 | Children Speech](https://docs.google.com/spreadsheets/d/1qSv9xltNGs3i_ojYUCw_bUCUCQo1RvRopXs1tqHFU1E/edit?gid=0#gid=0)
-        - [STT_CS Catalog  2 | Children Speech](https://docs.google.com/spreadsheets/d/1aDecTnM238oiSzl3_8RQ1AJ0ygIp5jWHyn_7bLMfR2c/edit?pli=1&gid=1018267863#gid=1018267863)
+        - [STT_CS Catalog  2 | Children Speech](https://docs.google.com/spreadsheets/d/1aDecTnM238oiSzl3_8RQ1AJ0ygIp5jWHyn_7bLMfR2c/edit?pli=1&gid=769901849#gid=769901849)
         - [STT_MV Catalog | Tibetan Movies](https://docs.google.com/spreadsheets/d/1UOhU5Jcge89URmfagDf7Imm_QP74opOx6QsS2LaOSd0/edit?usp=sharing)
         - [STT_AB Catalog | Audio Book](https://docs.google.com/spreadsheets/d/1yKSzConuVWo8BuMDs2mabF5iiBKUz2wF--LIabFN6QE/edit?usp=sharing)
         - [STT_PC Catalog | Podcast](https://docs.google.com/spreadsheets/d/1U6Bm7mx1XpbgvHzXlxGv_BQR-bhBern5/edit?gid=1125053837#gid=1125053837)
