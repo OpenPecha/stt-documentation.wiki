@@ -42,5 +42,5 @@ Repositories related to STT/TTS are
     - A pipeline to preprocess and train the MMS TTS model
 - [stt-spoken-to-written](https://github.com/OpenPecha/stt-spoken-to-written.git)
     - A notebook to prepare the training dataset for colloquial model 
-    - [Colloquial_catalog](https://docs.google.com/spreadsheets/d/1T9I5DDuFCLsV4Pzn_AxJL8Zc92pD-M2CZ0Y0YS276sk/edit?gid=0#gid=0)
+    - [NS Colloquial_catalog](https://docs.google.com/spreadsheets/d/1T9I5DDuFCLsV4Pzn_AxJL8Zc92pD-M2CZ0Y0YS276sk/edit?gid=0#gid=0)
             
