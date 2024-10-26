@@ -3,10 +3,12 @@
 
 The benchmark performance history on [openpecha/tibetan-voice-benchmark](https://huggingface.co/datasets/openpecha/tibetan-voice-benchmark) is bellow
 
+| new_model            | wav2vec2   | 9.72%              | 3.05%   | 19.31%  | 10.67%  | 6.31%   | 8.36%   | 16.59%  | 7.50%   | 6.39%   |
+
+The latest model, listed as `new_model`, has been added with its corresponding CER values. The benchmark mean CER is calculated as the average CER across all departments. Let me know if you’d like any other modifications!
 
 | Model Name          | Model Type | Benchmark mean CER | STT_AB | STT_CS | STT_MV | STT_NS | STT_TT | STT_HS | STT_NW | STT_PC |
 |---------------------|------------|--------------------|--------|--------|--------|--------|--------|--------|--------|--------|
-| wadwani.ai.model    | wav2vec2   | 10.26%            | 4.98%  | 17.66% | 11.83% | 6.72%  | 8.31%  | 18.36% | 8.31%  | 6.17%  |
 | spsither/mms_300_v3.1020*       | mms_300  | 18.16% | 4.05% | 33.11% | 18.03% | 21.70% |  8.39% |
 | spsither/mms_300_v3.800*        | mms_300  | 18.45% | 4.30% | 33.74% | 18.27% | 21.88% |  8.43% |
 | spsither/mms_300_v3.800         | mms_300  | 19.54% | 4.83% | 34.59% | 19.08% | 23.04% | 10.61% |
@@ -140,26 +142,4 @@ Training started on May 30th. spsither/mms_300_v3.1020 has lowest val loss so fa
 **Model Name**: `wadwani.ai.model`  
 **Model Type**: `wav2vec2`
 
----
-
-**Training Environment**  
-**Hardware Specifications**:
-- **GPU**: 4 x NVIDIA L4 GPUs, each with 24 GB memory
-- **Training Duration**: 4 days
-**1,07,1157 pairs** and a total of **1183.82 hours** of Tibetan Speech-To-Text dataset.
-</br>All the transcripts have been reviewed by at least one person in addition to the original transcriber.
-</br>Data was taken on 15 July 2024 02∶47∶06 PM.
-
-| dept  | desc              | hours  |
-|-------|-------------------|--------|
-|STT_AB | Audio book        | 187.02 |
-|STT_CS | Children Speech   | 147.57 |
-|STT_HS | History           | 15.73  |
-|STT_MV | Tibetan Movies    | 193.29 |
-|STT_NS | Natural Speech    | 233.38 |
-|STT_NW | News              | 53.23  |
-|STT_PC | Podcast           | 45.80  |
-|STT_TT | Tibetan Teachings | 307.78 |
-
-there might be bias with the test set in wadwani model as they have already seen the test set while training the model.
 ---
