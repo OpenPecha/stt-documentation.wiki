@@ -3,13 +3,14 @@
 
 The benchmark performance history on [openpecha/tibetan-voice-benchmark](https://huggingface.co/datasets/openpecha/tibetan-voice-benchmark) is bellow
 
-| new_model            | wav2vec2   | 9.72%              | 3.05%   | 19.31%  | 10.67%  | 6.31%   | 8.36%   | 16.59%  | 7.50%   | 6.39%   |
 
 The latest model, listed as `new_model`, has been added with its corresponding CER values. The benchmark mean CER is calculated as the average CER across all departments. Let me know if you’d like any other modifications!
 
 | Model Name          | Model Type | Benchmark mean CER | STT_AB | STT_CS | STT_MV | STT_NS | STT_TT | STT_HS | STT_NW | STT_PC |
 |---------------------|------------|--------------------|--------|--------|--------|--------|--------|--------|--------|--------|
-| spsither/mms_300_v3.1020*       | mms_300  | 18.16% | 4.05% | 33.11% | 18.03% | 21.70% |  8.39% |
+| ganga/mms_300_v4                 | wav2vec2   |15.23%      | 8.41%  | 29.89% | 19.34% | 10.27% | 13.24% | 19.28% | 11.18% | 10.23%|
+| wadwani/wav2vec2               | mms_300  |  13.22% |  5.11%  |  29.79% | 15.18%  | 10.48%  | 9.86 % | 18.65% | 9.2%   | 7.51 % |
+| spsither/mms_300_v3.1020*       | mms_300  | 18.16% | 4.05% | 33.11% | 18.03% | 21.70% |  8.39% | 16.58%  |  7.49%   |  6.3%   |
 | spsither/mms_300_v3.800*        | mms_300  | 18.45% | 4.30% | 33.74% | 18.27% | 21.88% |  8.43% |
 | spsither/mms_300_v3.800         | mms_300  | 19.54% | 4.83% | 34.59% | 19.08% | 23.04% | 10.61% |
 | openpecha/tibetan_asr_mms300_v1 | mms_300  | 19.89% | 4.71% | 33.63% | 24.72% | 21.90% |  9.44% |
@@ -134,5 +135,8 @@ Taking data snapshot at 24th may 2024. For 1006.15 hours of data with the follow
 |STT_TT     | 300.25 |
 
 Training started on May 30th. spsither/mms_300_v3.1020 has lowest val loss so far.
+
+
+
 
 
