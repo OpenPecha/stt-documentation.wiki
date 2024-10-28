@@ -136,8 +136,9 @@ Taking data snapshot at 24th may 2024. For 1006.15 hours of data with the follow
 
 Training started on May 30th. spsither/mms_300_v3.1020 has lowest val loss so far.
 
-
-Here’s the documentation for your latest model: ganga4364/mms_300_v4.9600
+---
+Here’s the documentation for your latest model: 
+ganga4364/mms_300_v4.96000
 checkpoint 96000 step. 
 
 ---
