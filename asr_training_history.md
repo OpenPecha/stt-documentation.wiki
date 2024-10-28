@@ -137,6 +137,40 @@ Taking data snapshot at 24th may 2024. For 1006.15 hours of data with the follow
 Training started on May 30th. spsither/mms_300_v3.1020 has lowest val loss so far.
 
 
+Here’s the documentation for your latest model: ganga4364/mms_300_v4.9600
+checkpoint 96000 step. 
 
+---
+
+### **Model Documentation**
+
+#### **Dataset Overview**
+- **Total Audio Files**: 1,391,020
+- **Total Audio Length**: 1,576.76 hours
+- **Data Collection Date**: October 18, 2024
+
+#### **Training Environment**
+- **Hardware Specifications**:
+  - **GPU**: 8 x NVIDIA L4 GPUs, each with 24 GB memory
+  - **Training Duration**: 4 days
+
+#### **Training Configuration**
+- **Model Parameters**:
+  - `per_device_train_batch_size`: 8
+  - `gradient_accumulation_steps`: 2
+  - `evaluation_strategy`: "steps"
+  - `save_steps`: 4000
+  - `eval_steps`: 4000
+  - `logging_steps`: 10
+  - `learning_rate`: 3e-5
+  - `num_train_epochs`: 10
+  - `save_total_limit`: 100
+  - `fp16`: True (mixed-precision training enabled)
+  - `warmup_steps`: 500
+  - `report_to`: ['wandb'] (logs to Weights & Biases)
+  - `push_to_hub`: False (not pushed to Hugging Face Hub)
+  - `dataloader_num_workers`: 4
+
+---
 
 
