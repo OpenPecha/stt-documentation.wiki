@@ -136,10 +136,3 @@ Taking data snapshot at 24th may 2024. For 1006.15 hours of data with the follow
 Training started on May 30th. spsither/mms_300_v3.1020 has lowest val loss so far.
 
 
----
-
-**Model Documentation**  
-**Model Name**: `wadwani.ai.model`  
-**Model Type**: `wav2vec2`
-
----
