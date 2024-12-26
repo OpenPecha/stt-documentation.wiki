@@ -9,6 +9,8 @@ The latest model, listed as `new_model`, has been added with its corresponding C
 
 | Model Name              | Model Type | BENCHMARK | Benchmark mean CER | STT_AB  | STT_CS  | STT_MV  | STT_NS  | STT_TT  | STT_HS  | STT_NW  | STT_PC  |
 |-------------------------|------------|-----------|--------------------|---------|---------|---------|---------|---------|---------|---------|---------|
+| wadhwani/wav2vec2/  | wav2vec2   | [benchmark v3](https://huggingface.co/datasets/ganga4364/stt_benchmark) | 33.25%            | 32.11% | 38.85% | 45.27% | 27.67% | 34.81% | 36.26% | 22.60% | 28.42% |
+
 | wadhwani/wav2vec2/  | wav2vec2   | [benchmark v1](https://huggingface.co/datasets/openpecha/tibetan-voice-benchmark/resolve/efc6be7d280c458cbad16df58428ae4378706865/test.csv) | 27.98%           | 7.90%  | 38.80% | 31.90% | 43.86% | 13.42% |        |        |        |
 | whisper-small-60k       | whisper    | [benchmark v3](https://huggingface.co/datasets/ganga4364/stt_benchmark) | 19.75%             | 10.75%  | 26.95%  | 26.35%  | 25.27%  | 16.53%  | 25.06%  | 11.06%  | 16.04%  |
 | whisper-small-95k       | whisper    | [benchmark v3](https://huggingface.co/datasets/ganga4364/stt_benchmark) | 19.19%             | 10.80%  | 25.92%  | 25.91%  | 24.54%  | 15.37%  | 24.38%  | 10.78%  | 15.81%  |
