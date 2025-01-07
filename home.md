@@ -19,6 +19,15 @@ Repositories related to STT/TTS are
         - [STT_NW Catalog | News](https://docs.google.com/spreadsheets/d/1f5KlXPou3UtmRCCEVgwgoJms5WkRiAqb/edit?gid=453963600#gid=453963600)
         - [STT Monthly Upload Stats | Stats](https://docs.google.com/spreadsheets/d/1dbMC6HSOgVQZ1YXDvl-sqgAieBFyeaPAS0g7QHbSRNk/edit?usp=sharing)
         - [STT Data Target Stats | Stats](https://docs.google.com/spreadsheets/d/10LZqr3KGAFlBAzbEQcGv_BsPBrX-mlKh0DPSHQq6MhM/edit?gid=60530289#gid=60530289)
+        - [STT_KH Catalog | Audio Book](https://docs.google.com/spreadsheets/d/1PibHtDBzU_i2eiq7xKqSSRoiBnt9mHpgWNfftMDv3Gk/edit?gid=0#gid=0)
+        - [STT_KH Catalog | Movies](https://docs.google.com/spreadsheets/d/1BokTDLs4HW4RMpDAer88k1YtsVVdQeYCTDp-ZR-X4iQ/edit?gid=0#gid=0)
+        - [STT_AM Catalog | Audio Book](https://docs.google.com/spreadsheets/d/1TXTmFTSbCuEy6nzZj--jjprFmZkpJZVz8gkMYrBcPUU/edit?gid=0#gid=0)
+        - [STT_AM Catalog | Movies](https://docs.google.com/spreadsheets/d/1Z4rSq49N4lfvJUQEZFcc_DMrPm8GS9-8e6nmFWTC7tg/edit?gid=0#gid=0)
+        - [STT_PC Catalog | Situ Rinpoche](https://docs.google.com/spreadsheets/d/1DHGdI8rBthetjjPvjl9VHkJ59B4GQQjmBgy6rtnSIBo/edit?gid=0#gid=0)
+
+
+
+
 
 - [pecha-tools-for-stt](https://github.com/OpenPecha/pecha-tools-for-stt)
     - The Next.js web app for annotation and reports
