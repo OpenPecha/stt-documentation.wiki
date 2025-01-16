@@ -24,6 +24,9 @@ Repositories related to STT/TTS are
         - [STT_AM Catalog | Audio Book](https://docs.google.com/spreadsheets/d/1TXTmFTSbCuEy6nzZj--jjprFmZkpJZVz8gkMYrBcPUU/edit?gid=0#gid=0)
         - [STT_AM Catalog | Movies](https://docs.google.com/spreadsheets/d/1Z4rSq49N4lfvJUQEZFcc_DMrPm8GS9-8e6nmFWTC7tg/edit?gid=0#gid=0)
         - [STT_PC Catalog | Situ Rinpoche](https://docs.google.com/spreadsheets/d/1DHGdI8rBthetjjPvjl9VHkJ59B4GQQjmBgy6rtnSIBo/edit?gid=0#gid=0)
+        - [STT_NY Catalog | Utsang](https://docs.google.com/spreadsheets/d/1RWFDtEjwo3hxcAx6xnnUqW7uzTrf9mfUAXto7YkipG4/edit?gid=1006256932#gid=1006256932)
+        - [STT_NY Catalog | Amdo](https://docs.google.com/spreadsheets/d/1WP9126_JjlMBB-1_UbI7e2p_kCiE3YhDjDD3dxV-cVw/edit?gid=1276121503#gid=1276121503)
+        - [STT_NY Catalog | Kham](https://docs.google.com/spreadsheets/d/1D27ZSQ7KaKUiO7hNPYvspGTvC5NjKufDxUlLUForZJQ/edit?gid=1690616908#gid=1690616908)
 
 
 
