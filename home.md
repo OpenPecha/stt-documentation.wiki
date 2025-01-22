@@ -28,6 +28,8 @@ Repositories related to STT/TTS are
         - [STT_NY Catalog | Amdo](https://docs.google.com/spreadsheets/d/1WP9126_JjlMBB-1_UbI7e2p_kCiE3YhDjDD3dxV-cVw/edit?gid=1276121503#gid=1276121503)
         - [STT_NY Catalog | Kham](https://docs.google.com/spreadsheets/d/1D27ZSQ7KaKUiO7hNPYvspGTvC5NjKufDxUlLUForZJQ/edit?gid=1690616908#gid=1690616908)
 
+        - [word correction Catalog | colloquial ]( - [STT_NY Catalog | Kham](https://docs.google.com/spreadsheets/d/1D27ZSQ7KaKUiO7hNPYvspGTvC5NjKufDxUlLUForZJQ/edit?gid=1690616908#gid=1690616908)
+)
 
 
 
